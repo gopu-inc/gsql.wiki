@@ -1,5 +1,6 @@
 
 <img width="280" height="280" alt="IMG_7686" src="https://github.com/user-attachments/assets/18eee28b-3957-4664-844b-4e0068c14df2" />
+
 > **GSQL - powered By gopu.inc**
 
 *GSQL est une surcouche Python moderne pour SQLite qui ajoute un shell interactif, un cache intelligent, et des outils de productivité à la robustesse de SQLite.*
